@@ -1,0 +1,22 @@
+@prefix eco: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix dwc: <http://rs.tdwg.org/dwc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ecopunk.org/entity/taxa/tachyglossus-aculeatus> a eco:MammalSpecimen ;
+    dct:title "Short-beaked Echidna" ;
+    dwc:scientificName "Tachyglossus aculeatus" ;
+    dwc:vernacularName "Short-beaked echidna" ;
+    dwc:order "Monotremata" ;
+    dwc:family "Tachyglossidae" ;
+    eco:bodyPlan "echidna" ;
+    eco:bodyLengthM "0.45"^^xsd:decimal ;
+    eco:tailLengthM "0.04"^^xsd:decimal ;
+    eco:spanM "0.225"^^xsd:decimal ;
+    eco:adultMassKg "4.5"^^xsd:decimal ;
+    eco:groundContact "paw_y_0" ;
+    eco:nonViolent true ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/tachyglossus-aculeatus#socket_paw_plant> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/tachyglossus-aculeatus#socket_snout_forage> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/tachyglossus-aculeatus#socket_tail_or_patagium> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/tachyglossus-aculeatus#socket_gaze> .
