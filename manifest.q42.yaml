@@ -1,5 +1,5 @@
 schema: "yaml-ld-q42/v2"
-"@id": "https://ecopunk.org/entity/taxa/tachyglossus-aculeatus"
+"@id": "https://ns.civics.au/ecopunk/entity/taxa/tachyglossus-aculeatus"
 "@type": "HypermediaAssetManifest"
 name: "tachyglossus-aculeatus"
 slug: "tachyglossus-aculeatus"
@@ -36,3 +36,18 @@ maturity_tier: "M0"
 provenance:
   was_derived_from: "urn:sha256:eafa6d8761f5dac4555804cf739a31d84dab734cd04f871af247869e76b5ac60"
   pre_upgrade_sha256: "eafa6d8761f5dac4555804cf739a31d84dab734cd04f871af247869e76b5ac60"
+
+spatial_boundaries:
+  aabb_min_m: [-0.1539, 0.0, -0.229]
+  aabb_max_m: [0.157, 0.2053, 0.32]
+  coordinate_frame: "right_handed_y_up_meters"
+
+multi_scale_layers:
+  - "L0Continuum"
+  - "L1RigidArticulatedPgaXpbd"
+  - "L2SoftBodyFluid"
+  - "L3MolecularChemical"
+  - "L4CellularBiological"
+  - "L5EcologicalGeomorphic"
+  - "L6QuantumPhysics"
+human_review_status: "PENDING_HUMAN_REVIEW"

@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 781312,
-    "path": "\\\\?\\C:\\github\\eco-intent\\tachyglossus-aculeatus\\dist\\tachyglossus-aculeatus.10d",
+    "path": "\\/?/<workspace>/eco-intent\\tachyglossus-aculeatus/dist\\tachyglossus-aculeatus.10d",
     "sha256": "887f8163fe63a1ea5a05d767ed343735b7fd3b212600357e278a28b1817e1617"
   },
   "textures": {
