@@ -2,26 +2,26 @@
   "projection": {
     "active_harmonic_order": 12,
     "bounds_max": [
-      0.15700000524520874,
-      0.20539000630378723,
-      0.31999000906944275
+      0.15700118243694305,
+      0.20539134740829468,
+      0.32009363174438477
     ],
     "bounds_min": [
-      -0.15395000576972961,
-      0.0,
-      -0.2290399968624115
+      -0.15394148230552673,
+      0.00006444150494644418,
+      -0.2290482074022293
     ],
     "camera_aspect": 1.0,
-    "camera_distance": 0.9363383650779724,
+    "camera_distance": 0.9364365339279175,
     "camera_fit_margin": 1.0800000429153442,
     "camera_target": [
-      0.001524999737739563,
-      0.10269500315189362,
-      0.045475006103515625
+      0.0015298500657081604,
+      0.10272789746522903,
+      0.04552271217107773
     ],
-    "colors": "canonical-SurfaceReading",
+    "colors": "absent-renderer-default",
     "field_representation": "QuantizedMesh",
-    "holo_segment_count": 18,
+    "holo_segment_count": 20,
     "lighting": {
       "ambient_intensity": 0.44999998807907104,
       "clear_color": [
@@ -44,80 +44,80 @@
     },
     "materials": "canonical-MAT1",
     "normals": "authored",
-    "requested_camera_distance": 0.9363383650779724,
+    "requested_camera_distance": 0.9364365339279175,
     "screen_space_ao_available": true,
     "screen_space_ao_radius_m": 0.05000000074505806,
     "screen_space_ao_samples": 12,
     "screen_space_ao_strength": 0.75,
     "shadows_available": true,
-    "tangents": "absent-renderer-derived",
-    "texture_coordinates": "absent",
-    "triangle_count": 53844,
-    "vertex_count": 27554,
+    "tangents": "authored",
+    "texture_coordinates": "authored-UV01",
+    "triangle_count": 15988,
+    "vertex_count": 8626,
     "vertical_tan_half_fov": 0.4142135679721832
   },
   "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 781312,
-    "path": "\\/?/<workspace>/eco-intent\\tachyglossus-aculeatus/dist\\tachyglossus-aculeatus.10d",
-    "sha256": "887f8163fe63a1ea5a05d767ed343735b7fd3b212600357e278a28b1817e1617"
+    "bytes": 2370048,
+    "path": "\\\\?\\C:\\synth-output\\scratch\\ecointent_stage\\tachyglossus-aculeatus\\cubic_exhibit\\export\\tachyglossus-aculeatus-pbr.10d",
+    "sha256": "5318a1e1a3077aef0df983fcc697bc9fd3642f40410c417a9605e9feb78cfa23"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "auto_discovered": false,
+    "requested": 0,
+    "resident": 0,
+    "status": "no external MAT4 textures referenced"
   },
   "views": [
     {
-      "bytes": 205307,
-      "camera_distance_applied": 0.9363383650779724,
-      "camera_distance_requested": 0.9363383650779724,
+      "bytes": 4874990,
+      "camera_distance_applied": 0.9364365339279175,
+      "camera_distance_requested": 0.9364365339279175,
       "camera_pitch": 0.2800000011920929,
       "camera_target": [
-        0.001524999737739563,
-        0.10269500315189362,
-        0.045475006103515625
+        0.0015298500657081604,
+        0.10272789746522903,
+        0.04552271217107773
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
       "height": 2048,
-      "sha256": "c8c0d30d100aadc19868eaf441c306b1f2077b8756fb0d35f99629fc4402aa31",
+      "sha256": "c28f069d523aea0d45d43d5e2c19ebb23d889d894e88036a14082f8fe45b2ac9",
       "width": 2048
     },
     {
-      "bytes": 176688,
-      "camera_distance_applied": 0.9363383650779724,
-      "camera_distance_requested": 0.9363383650779724,
+      "bytes": 4842698,
+      "camera_distance_applied": 0.9364365339279175,
+      "camera_distance_requested": 0.9364365339279175,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
-        0.001524999737739563,
-        0.10269500315189362,
-        0.045475006103515625
+        0.0015298500657081604,
+        0.10272789746522903,
+        0.04552271217107773
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
       "height": 2048,
-      "sha256": "4014b5bb78c01d11cd2f96ef1fb1f6931be00d26134acaefff7fa351c10e0750",
+      "sha256": "a0d01c17645e4d07252c6555c8027d52b6b1a82209735218026bc2119fefbcee",
       "width": 2048
     },
     {
-      "bytes": 207250,
-      "camera_distance_applied": 0.9363383650779724,
-      "camera_distance_requested": 0.9363383650779724,
+      "bytes": 4853125,
+      "camera_distance_applied": 0.9364365339279175,
+      "camera_distance_requested": 0.9364365339279175,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
-        0.001524999737739563,
-        0.10269500315189362,
-        0.045475006103515625
+        0.0015298500657081604,
+        0.10272789746522903,
+        0.04552271217107773
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
       "height": 2048,
-      "sha256": "0f3c7a51d7ca41b36ffadedbf6f29122cfccbe45a86934f93b4055120b857ffc",
+      "sha256": "9de7c74dc300827cb70c857d9f2b8403e64f3578b14c0338bafc7868379d214e",
       "width": 2048
     }
-  ],
-  "work_packet": "TW-22",
-  "slug": "tachyglossus-aculeatus",
-  "inspected_by_generator": false
+  ]
 }
