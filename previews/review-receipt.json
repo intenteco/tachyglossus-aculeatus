@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 2177792,
-    "path": "\\\\?\\C:\\github\\eco-intent\\tachyglossus-aculeatus\\dist\\tachyglossus-aculeatus-pbr.10d",
+    "path": "tachyglossus-aculeatus/dist/tachyglossus-aculeatus-pbr.10d",
     "sha256": "bb5774920b4045cfeeffd8889f864eb77858d4c27d4b5032ff5049eb35d19352"
   },
   "textures": {
     "asset_key": "outputs/tachyglossus-aculeatus-pbr.10d",
     "auto_discovered": false,
-    "hmc_path": "C:\\github\\eco-intent\\tachyglossus-aculeatus\\dist\\tachyglossus-aculeatus.hmc",
+    "hmc_path": "tachyglossus-aculeatus/dist/tachyglossus-aculeatus.hmc",
     "hmc_sha256": "c6d6275d7b3335b543601cb81d032643aab82583d336771180d28684fbe4a75f",
     "requested": 2,
     "resident": 2
