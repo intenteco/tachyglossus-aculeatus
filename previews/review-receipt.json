@@ -42,7 +42,7 @@
         0.40824830532073975
       ]
     },
-    "materials": "canonical-MAT1",
+    "materials": "canonical-MAT5",
     "normals": "absent-renderer-derived",
     "requested_camera_distance": 3.5649354457855225,
     "screen_space_ao_available": true,
@@ -61,20 +61,20 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 2177792,
-    "path": "\\\\?\\C:\\Users\\Hp\\AppData\\Local\\Temp\\n10d_tachyglossus-aculeatus_qokbs7kl\\tachyglossus-aculeatus-pbr.10d",
+    "path": "\\\\?\\C:\\github\\eco-intent\\tachyglossus-aculeatus\\dist\\tachyglossus-aculeatus-pbr.10d",
     "sha256": "bb5774920b4045cfeeffd8889f864eb77858d4c27d4b5032ff5049eb35d19352"
   },
   "textures": {
     "asset_key": "outputs/tachyglossus-aculeatus-pbr.10d",
     "auto_discovered": false,
-    "hmc_path": "C:\\Users\\Hp\\AppData\\Local\\Temp\\n10d_tachyglossus-aculeatus_qokbs7kl\\stage\\tachyglossus-aculeatus.hmc",
+    "hmc_path": "C:\\github\\eco-intent\\tachyglossus-aculeatus\\dist\\tachyglossus-aculeatus.hmc",
     "hmc_sha256": "c6d6275d7b3335b543601cb81d032643aab82583d336771180d28684fbe4a75f",
     "requested": 2,
     "resident": 2
   },
   "views": [
     {
-      "bytes": 5189711,
+      "bytes": 778084,
       "camera_distance_applied": 3.5649354457855225,
       "camera_distance_requested": 3.5649354457855225,
       "camera_pitch": 0.2800000011920929,
@@ -85,12 +85,12 @@
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
-      "height": 2048,
-      "sha256": "8e67510a50c6d1461159a6c37afe41ee259b225b549f48d37f1b3bea0a9d5e05",
-      "width": 2048
+      "height": 768,
+      "sha256": "91734a47a3bbd6281b625cc80c502c9c02c71f83064840fd8ad3f8766e6329b0",
+      "width": 768
     },
     {
-      "bytes": 4962331,
+      "bytes": 727428,
       "camera_distance_applied": 3.5649354457855225,
       "camera_distance_requested": 3.5649354457855225,
       "camera_pitch": 0.11999999731779099,
@@ -101,12 +101,12 @@
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
-      "height": 2048,
-      "sha256": "a69456b062b3bc4b9193d4d63cade8316368ea61d9d414b04ad1984a5be25f74",
-      "width": 2048
+      "height": 768,
+      "sha256": "db2eaca5cdbf68691c8eb22e2cfd59c2119e3da14140b133e09c326d83a3779e",
+      "width": 768
     },
     {
-      "bytes": 5205480,
+      "bytes": 781328,
       "camera_distance_applied": 3.5649354457855225,
       "camera_distance_requested": 3.5649354457855225,
       "camera_pitch": 0.11999999731779099,
@@ -117,9 +117,9 @@
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
-      "height": 2048,
-      "sha256": "e58c2302ecf69055f804b18e432f3df8f3894f273c3d75330c3a66d399e3c5bf",
-      "width": 2048
+      "height": 768,
+      "sha256": "4696b59fb8e5596e9185aecf82a5fc981495f79fedb5ff02b5b0752433eb0c2d",
+      "width": 768
     }
   ]
 }
